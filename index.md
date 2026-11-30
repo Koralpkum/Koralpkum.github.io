@@ -26,8 +26,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 8 | Searching & Hashing | Search algorithms and hash tables for efficient data retrieval | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Four sorting algorithms using different approaches to organize data | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab09-sorting) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
-
 ---
 
 ## 📈 Big-O cheat sheet (what I learned)
