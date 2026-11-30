@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/Koralpkum) · [LinkedIn](https://linkedin.com/in/koralp-kum-019291336) · [Email](mailto:koralpkum99@gmail.com)
+📫 [GitHub](https://github.com/Koralpkum) · [LinkedIn](https://linkedin.com/in/koralp-kum-019291336) · Email: koralpkum99@gmail.com
 
 ---
 
