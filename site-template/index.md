@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/Koralpkum) · [LinkedIn](https://www.linkedin.com/in/https://linkedin.com/in/koralp-kum-019291336) · [Email](koralpkum99@gmail.com)
+📫 [GitHub](https://github.com/Koralpkum) · [LinkedIn](https://linkedin.com/in/koralp-kum-019291336) · [Email](mailto:koralpkum99@gmail.com)
 
 ---
 
@@ -21,7 +21,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 3 | Complexity Analysis | Performence tests for algorithms with different time complexities | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | A dynamic array list with insertion, removal and search operations | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | Singly linked list with insertion, deletion and deep copying | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | An array-based linked list and recursive functions | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 6 | Array-Based Linked List & Recursion | An array-based linked list and functions that solves problems using recursive | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 7 | Stacks & Queues | Different stack and queue implementations, along with a bracket checker | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab07-stacks-queues) |
 | 8 | Searching & Hashing | Search algorithms and hash tables for efficient data retrieval | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Four sorting algorithms using different approaches to organize data | [view](https://github.com/Koralpkum/Koralpkum.github.io/tree/main/labs/lab09-sorting) |
